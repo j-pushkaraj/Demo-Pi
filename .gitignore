@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Database files
+dataset.db
+
+# Uploaded images
+static/uploads/*.jpg
+static/uploads/*.jpeg
+static/uploads/*.png
+
+# IDE / OS specific files
+.idea/
+.vscode/
+.DS_Store
