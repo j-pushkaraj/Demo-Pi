@@ -72,8 +72,8 @@ flowchart LR
     Cam -->|POST /upload_base64 JSON| Server
 
     subgraph Storage["Persistence Layer"]
-        Disk[("Filesystem (static/uploads/*.jpg)")]
-        DB[("SQLite Catalog (dataset.db / database.py)")]
+        Disk[("Filesystem - static/uploads/*.jpg")]
+        DB[("SQLite Catalog - dataset.db / database.py")]
     end
 
     Server -->|Write Timestamped Image| Disk
