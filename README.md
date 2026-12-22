@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:db2777,100:7c3aed&height=210&section=header&text=Demo-Pi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=IoT%20Edge%20%26%20Webcam%20Dataset%20Collection%20Viewer&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Demo-Pi Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:db2777,100:7c3aed&height=210&section=header&text=Demo-Pi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=IoT%20Edge%20and%20Webcam%20Dataset%20Collection%20Viewer&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Demo-Pi Banner" />
 
 <br />
 
