@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:db2777,100:7c3aed&height=210&section=header&text=Demo-Pi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=IoT%20Edge%20and%20Webcam%20Dataset%20Collection%20Viewer&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Demo-Pi Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Demo-Pi&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=IoT%20Edge%20and%20Webcam%20Dataset%20Collection%20Viewer&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Demo-Pi Banner" />
 
 <br />
 
 <!-- Tech Stack Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-3.0-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/OpenCV-4.9-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-Edge%20Ready-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/SQLite-Metadata%20DB-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-Glassmorphism-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Python-3.9+-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-3.0-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
+  <img src="https://img.shields.io/badge/OpenCV-4.9-1E293B?logo=opencv&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-Edge%20Ready-1E293B?logo=raspberrypi&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/SQLite-Metadata%20DB-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-Glassmorphism-1E293B?logo=tailwindcss&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Tailwind CSS" />
 </p>
 
 <!-- GitHub Dynamic Badges -->
 <p>
-  <a href="https://github.com/j-pushkaraj/Demo-Pi/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Demo-Pi?style=for-the-badge&color=db2777&logo=github" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/Demo-Pi/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Demo-Pi?style=for-the-badge&color=9333ea&logo=git" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Demo-Pi?style=for-the-badge&color=7c3aed&logo=files&logoColor=white" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Demo-Pi?style=for-the-badge&color=831843&logo=clockify&logoColor=white" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/Demo-Pi/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Demo-Pi?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/Demo-Pi/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Demo-Pi?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Demo-Pi?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Demo-Pi?logo=clockify&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
 </p>
 
 <!-- Quick Navigation -->
@@ -35,17 +35,21 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="overview"></a>
-## 📸 Executive Overview
+## Executive Overview
 
 **Demo-Pi (Dataset Collection Viewer)** is a lightweight, LAN-ready IoT image acquisition platform built for collecting and curating computer vision datasets from **Raspberry Pi edge cameras** and **live webcams**. It combines a **Flask REST backend**, **SQLite metadata catalog**, an **OpenCV edge capture CLI** (`client/capture.py`), and a dark **glassmorphism Tailwind CSS gallery** with live browser webcam capture and single/bulk dataset management.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="features"></a>
-## ✨ Key Features
+## Key Features
 
 | Module | Capability | Implementation Highlights |
 | :--- | :--- | :--- |
@@ -56,10 +60,12 @@
 | 🗑️ **Single & Bulk Cleanup** | Synchronized deletion | REST `DELETE` endpoints remove both SQLite rows and physical image files from disk with confirmation prompts. |
 | 🌐 **LAN-Ready Ingestion** | Multi-device edge collection | Flask binds on `0.0.0.0:5001`, allowing multiple Raspberry Pi nodes on the local network to push images to one central viewer. |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="architecture"></a>
-## 🏗️ Edge-to-Web Capture Architecture
+## Edge-to-Web Capture Architecture
 
 ```mermaid
 flowchart LR
@@ -81,31 +87,35 @@ flowchart LR
     Server -->|GET & DELETE /api/images| UI["Glassmorphism Gallery UI (templates/index.html)"]
     Disk -.->|Static Image URLs| UI
 
-    style Pi fill:#831843,stroke:#f472b6,stroke-width:2px,color:#ffffff
-    style Cam fill:#9d174d,stroke:#f472b6,stroke-width:2px,color:#ffffff
-    style Server fill:#db2777,stroke:#fbcfe8,stroke-width:2px,color:#ffffff
-    style Disk fill:#1e293b,stroke:#c084fc,stroke-width:2px,color:#f8fafc
-    style DB fill:#1e293b,stroke:#c084fc,stroke-width:2px,color:#f8fafc
-    style UI fill:#7c3aed,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    style Pi fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style Cam fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Server fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Disk fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style DB fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style UI fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="tech-stack"></a>
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Web Server & API** | ![Flask](https://img.shields.io/badge/Flask_3.0.3-000000?style=flat-square&logo=flask&logoColor=white) | Multipart/base64 image ingestion, gallery rendering, and JSON REST endpoints |
-| **Edge Capture** | ![OpenCV](https://img.shields.io/badge/OpenCV_4.9_&_Requests-5C3EE8?style=flat-square&logo=opencv&logoColor=white) | Camera frame acquisition, JPEG encoding, and HTTP upload from edge devices |
-| **Metadata Store** | ![SQLite](https://img.shields.io/badge/SQLite3-003B57?style=flat-square&logo=sqlite&logoColor=white) | Lightweight `dataset.db` persistence for image IDs, filenames, and timestamps |
-| **Frontend UI** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_&_Vanilla_JS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) | Responsive glassmorphism gallery, live webcam stream, and Fetch API controls |
-| **TLS / Crypto Deps** | ![OpenSSL](https://img.shields.io/badge/pyOpenSSL_&_cryptography-7C3AED?style=flat-square&logo=letsencrypt&logoColor=white) | Included in `requirements.txt` for optional HTTPS/adhoc TLS setups (useful for remote webcam permissions) |
+| **Web Server & API** | ![Flask](https://img.shields.io/badge/Flask_3.0.3-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Multipart/base64 image ingestion, gallery rendering, and JSON REST endpoints |
+| **Edge Capture** | ![OpenCV](https://img.shields.io/badge/OpenCV_4.9_&_Requests-1E293B?logo=opencv&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Camera frame acquisition, JPEG encoding, and HTTP upload from edge devices |
+| **Metadata Store** | ![SQLite](https://img.shields.io/badge/SQLite3-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Lightweight `dataset.db` persistence for image IDs, filenames, and timestamps |
+| **Frontend UI** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_&_Vanilla_JS-1E293B?logo=tailwindcss&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive glassmorphism gallery, live webcam stream, and Fetch API controls |
+| **TLS / Crypto Deps** | ![OpenSSL](https://img.shields.io/badge/pyOpenSSL_&_cryptography-1E293B?logo=letsencrypt&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Included in `requirements.txt` for optional HTTPS/adhoc TLS setups (useful for remote webcam permissions) |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="getting-started"></a>
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone & Set Up Virtual Environment
 ```bash
@@ -139,10 +149,12 @@ python client/capture.py
 > CAMERA_INDEX = 0
 > ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="api-endpoints"></a>
-## 📡 REST API Endpoints
+## REST API Endpoints
 
 | Method | Endpoint | Payload / Params | Status | Description |
 | :---: | :--- | :--- | :---: | :--- |
@@ -166,10 +178,12 @@ CREATE TABLE IF NOT EXISTS images (
 
 </details>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="project-structure"></a>
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Demo-Pi/
@@ -184,14 +198,16 @@ Demo-Pi/
     └── uploads/            # Auto-created storage directory for captured JPEGs
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <div align="center">
 
-### 👨‍💻 Author
+### Author
 
 Built with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:831843,50:db2777,100:7c3aed&height=110&section=footer" width="100%" alt="Demo-Pi Footer" />
+<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Demo-Pi Footer" />
 
 </div>
